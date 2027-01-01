@@ -1,0 +1,141 @@
+{
+ "slots": 24,
+ "robots": 3,
+ "rows": 5,
+ "max_work_between_charges": 8,
+ "charge_duration": 1,
+ "charges_per_robot": 2,
+ "tau": 0.3,
+ "seed": 112,
+ "tasks": [
+  {
+   "id": "H0",
+   "kind": "harvest",
+   "row": 3,
+   "duration": 2,
+   "ready": 6,
+   "deadline": 16
+  },
+  {
+   "id": "H1",
+   "kind": "harvest",
+   "row": 0,
+   "duration": 3,
+   "ready": 4,
+   "deadline": 15
+  },
+  {
+   "id": "H2",
+   "kind": "harvest",
+   "row": 2,
+   "duration": 1,
+   "ready": 2,
+   "deadline": 11
+  },
+  {
+   "id": "H3",
+   "kind": "harvest",
+   "row": 4,
+   "duration": 1,
+   "ready": 7,
+   "deadline": 16
+  },
+  {
+   "id": "H4",
+   "kind": "harvest",
+   "row": 1,
+   "duration": 2,
+   "ready": 6,
+   "deadline": 16
+  },
+  {
+   "id": "H5",
+   "kind": "harvest",
+   "row": 2,
+   "duration": 1,
+   "ready": 0,
+   "deadline": 9
+  },
+  {
+   "id": "H6",
+   "kind": "harvest",
+   "row": 4,
+   "duration": 1,
+   "ready": 7,
+   "deadline": 16
+  },
+  {
+   "id": "H7",
+   "kind": "harvest",
+   "row": 3,
+   "duration": 2,
+   "ready": 10,
+   "deadline": 20
+  },
+  {
+   "id": "H8",
+   "kind": "harvest",
+   "row": 3,
+   "duration": 3,
+   "ready": 0,
+   "deadline": 11
+  },
+  {
+   "id": "H9",
+   "kind": "harvest",
+   "row": 1,
+   "duration": 2,
+   "ready": 10,
+   "deadline": 20
+  },
+  {
+   "id": "H10",
+   "kind": "harvest",
+   "row": 1,
+   "duration": 3,
+   "ready": 13,
+   "deadline": 24
+  },
+  {
+   "id": "H11",
+   "kind": "harvest",
+   "row": 3,
+   "duration": 2,
+   "ready": 4,
+   "deadline": 14
+  },
+  {
+   "id": "S0",
+   "kind": "spray",
+   "row": 3,
+   "duration": 3,
+   "ready": 6,
+   "deadline": 17
+  },
+  {
+   "id": "S1",
+   "kind": "spray",
+   "row": 2,
+   "duration": 2,
+   "ready": 7,
+   "deadline": 17
+  },
+  {
+   "id": "S2",
+   "kind": "spray",
+   "row": 4,
+   "duration": 3,
+   "ready": 7,
+   "deadline": 18
+  },
+  {
+   "id": "S3",
+   "kind": "spray",
+   "row": 1,
+   "duration": 2,
+   "ready": 10,
+   "deadline": 20
+  }
+ ],
+ "name": "instance_3"
+}
