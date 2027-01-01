@@ -25,6 +25,7 @@ Times were measured on a Core i7-10510U laptop.
 | `python partD/partD.py` | 20 s | D2 to D5 | `partD/plots/d2_run1_heatmaps.png`, `d2_run2_heatmaps.png`, `d2_error_entropy.png`, `d3_tv_distance.png`, `d5_kidnapping.png` |
 | `python partE/partE.py` | 17 s | E1 to E4 | `partE/plots/e3_policy_full.png`, `e3_policy_low.png`, `e4_loss_bound.png` |
 | `python partF/partF.py` | 3 min 5 s | F1 to F3 | `partF/plots/f_learning_curves.png`, `f3_comparison.png` |
+| `python partF/mud_check.py` | 50 s | Additional four-seed check in F3 | none |
 
 Part F runs its 10 seeds in up to 4 processes. The results do not depend on the number of processes.
 
